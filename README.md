@@ -183,6 +183,7 @@ English | [简体中文](README-CN.md)
 |[CursorLens](https://github.com/HamedMP/CursorLens) | ![GitHub Repo stars](https://badgen.net/github/stars/HamedMP/CursorLens) | Open-source dashboard for Cursor.sh IDE | Cursor monitoring panel|
 |[win-claude-code](https://github.com/somersby10ml/win-claude-code) | ![GitHub Repo stars](https://badgen.net/github/stars/somersby10ml/win-claude-code) | Claude Code for Windows: No WSL. No Docker. Just code. | Windows native support|
 |[opencode](https://github.com/opencode-ai/opencode) | ![GitHub Repo stars](https://badgen.net/github/stars/opencode-ai/opencode) | A powerful AI coding agent built for the terminal | AI coding agent (archived)|
+|[obsidian-knowledge-brain](https://github.com/Tubo2333/obsidian-knowledge-brain) | ![GitHub Repo stars](https://badgen.net/github/stars/Tubo2333/obsidian-knowledge-brain) | AI agent cross-session knowledge memory, captures decisions & bug fixes, evolves project rules — v4.0 MIT, supports Claude Code/Cursor/Gemini CLI/Codex | Knowledge management skill |
 
 ## Reverse Engineering & Analysis
 
